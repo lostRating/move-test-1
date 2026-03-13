@@ -11,11 +11,3 @@ toolchain-version = "1.66.2"
 build-config = { flavor = "sui", edition = "2024" }
 upgrade-capability = "0x6454846177d2ce5a017c7855dfc28d7a17403cd9c7127b3ff5ce61c109e2785e"
 
-[published.testnet]
-chain-id = "4c78adac"
-published-at = "0xcf8502232f27a4a1eef2bb92b4b3be7d03b721fd5c38896bab81698e94897cb1"
-original-id = "0xa107197914634803118031573263a8f88ac7f4fb37f228c4a069e1d3b41afd11"
-version = 2
-toolchain-version = "1.66.2"
-build-config = { flavor = "sui", edition = "2024" }
-upgrade-capability = "0xab00c38e76e4a6a89a3530c7529c414f5bdf2e1c0131e48e0afc54ca5b1dd8ec"
