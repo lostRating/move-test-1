@@ -4,6 +4,42 @@
 [move]
 version = 4
 
+[pinned.jupnet_devnet_to_sui_testnet.MoveStdlib]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "655576caa3d7faaed39ebbc15d1bcc91d0761aee" }
+use_environment = "jupnet_devnet_to_sui_testnet"
+manifest_digest = "C4FE4C91DE74CBF223B2E380AE40F592177D21870DC2D7EB6227D2D694E05363"
+deps = {}
+
+[pinned.jupnet_devnet_to_sui_testnet.Sui]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "655576caa3d7faaed39ebbc15d1bcc91d0761aee" }
+use_environment = "jupnet_devnet_to_sui_testnet"
+manifest_digest = "8783D4579BDA814AEC3757829915333897D6CBA166E58666E376C767CE6D0EFB"
+deps = { MoveStdlib = "MoveStdlib" }
+
+[pinned.jupnet_devnet_to_sui_testnet.version_project]
+source = { root = true }
+use_environment = "jupnet_devnet_to_sui_testnet"
+manifest_digest = "313E4C255D3481647F9747B695DC521133497818713946F78192AD986A789FC1"
+deps = { std = "MoveStdlib", sui = "Sui" }
+
+[pinned.jupnet_devnet_to_testnet.MoveStdlib]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "655576caa3d7faaed39ebbc15d1bcc91d0761aee" }
+use_environment = "jupnet_devnet_to_testnet"
+manifest_digest = "C4FE4C91DE74CBF223B2E380AE40F592177D21870DC2D7EB6227D2D694E05363"
+deps = {}
+
+[pinned.jupnet_devnet_to_testnet.Sui]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "655576caa3d7faaed39ebbc15d1bcc91d0761aee" }
+use_environment = "jupnet_devnet_to_testnet"
+manifest_digest = "FB5B59A4C68E706344AFFE202F0BBD448D4E30F57614D4AF66AE0CE8A73A7DE0"
+deps = { MoveStdlib = "MoveStdlib" }
+
+[pinned.jupnet_devnet_to_testnet.version_project]
+source = { root = true }
+use_environment = "jupnet_devnet_to_testnet"
+manifest_digest = "A15E1632416C33C22BD17083293A865D8C928E277285A046E4207BA63ED36942"
+deps = { std = "MoveStdlib", sui = "Sui" }
+
 [pinned.testnet.MoveStdlib]
 source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "563c15820b27dec9cbe75f826a3b6243ef44da1a" }
 use_environment = "testnet"

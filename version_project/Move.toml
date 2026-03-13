@@ -1,14 +1,6 @@
 [package]
 name = "version_project"
-edition = "2024"         # edition = "legacy" to use legacy (pre-2024) Move
-# license = ""           # e.g., "MIT", "GPL", "Apache 2.0"
-# authors = ["..."]      # e.g., ["Joe Smith (joesmith@noemail.com)", "John Snow (johnsnow@noemail.com)"]
-published-at = "0x82432dacc16709f078d882317200943e1e77cc25b585bf02e89e4b5476cd18db"
+edition = "2024"
 
-[dependencies]
-
-# Read more about the package management system options:
-# https://docs.sui.io/guides/developer/sui-101/move-package-management
-
-[addresses]
-version_project = "0x82432dacc16709f078d882317200943e1e77cc25b585bf02e89e4b5476cd18db"
+[environments]
+jupnet_devnet_to_sui_testnet = "4c78adac"
